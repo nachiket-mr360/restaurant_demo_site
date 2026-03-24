@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Villa Restaurant - Delicious Food, Delivered Fresh</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-utensils"></i>
+                <span>Spice Villa</span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up" data-aos-duration="1000">
+                Delicious Food, <span class="highlight">Delivered Fresh</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                Experience the best taste with our premium dishes
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                <a href="#menu" class="btn btn-primary">
+                    <i class="fas fa-shopping-cart"></i> Order Now
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    Learn More
+                </a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up" data-aos-duration="800">
+                <h2 class="section-title">Our <span class="highlight">Menu</span></h2>
+                <p class="section-subtitle">Explore our delicious offerings</p>
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="menu-tabs" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                <button class="tab-btn active" data-category="starters">
+                    <i class="fas fa-carrot"></i> Starters
+                </button>
+                <button class="tab-btn" data-category="main-course">
+                    <i class="fas fa-drumstick-bite"></i> Main Course
+                </button>
+                <button class="tab-btn" data-category="desserts">
+                    <i class="fas fa-ice-cream"></i> Desserts
+                </button>
+            </div>
+            
+            <!-- Menu Items Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Starters -->
+                <div class="menu-item active" data-category="starters" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1541544744-378ca6f009c9?w=500&h=350&fit=crop" alt="Crispy Spring Rolls">
+                            <div class="menu-badge">Popular</div>
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Crispy Spring Rolls</h3>
+                            <p class="menu-description">Golden fried rolls filled with fresh vegetables and aromatic spices</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹249</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item active" data-category="starters" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&h=350&fit=crop" alt="Chicken Tikka">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Chicken Tikka</h3>
+                            <p class="menu-description">Marinated chicken pieces grilled to perfection with tandoori spices</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹399</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item active" data-category="starters" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1606491956689-2ea28c674653?w=500&h=350&fit=crop" alt="Garlic Bread">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Garlic Bread</h3>
+                            <p class="menu-description">Toasted bread with garlic butter and herbs, crispy and flavorful</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹199</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item active" data-category="starters" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&h=350&fit=crop" alt="Paneer 65">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Paneer 65</h3>
+                            <p class="menu-description">Crispy fried cottage cheese cubes tossed in spicy curry leaves</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹329</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Main Course -->
+                <div class="menu-item" data-category="main-course" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1585937421612-70e008356f67?w=500&h=350&fit=crop" alt="Butter Chicken">
+                            <div class="menu-badge">Bestseller</div>
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Butter Chicken</h3>
+                            <p class="menu-description">Classic creamy tomato curry with tender chicken pieces</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹549</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="main-course" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&h=350&fit=crop" alt="Biryani">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Hyderabadi Biryani</h3>
+                            <p class="menu-description">Aromatic basmati rice cooked with marinated meat and saffron</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹499</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="main-course" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&h=350&fit=crop" alt="Dal Makhani">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Dal Makhani</h3>
+                            <p class="menu-description">Rich and creamy black lentils slow-cooked overnight</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹379</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="main-course" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=500&h=350&fit=crop" alt="Fish Curry">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Fish Curry</h3>
+                            <p class="menu-description">Fresh fish in traditional coconut-based curry gravy</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹599</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=500&h=350&fit=crop" alt="Gulab Jamun">
+                            <div class="menu-badge">Sweet</div>
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Gulab Jamun</h3>
+                            <p class="menu-description">Soft milk dumplings soaked in rose-flavored sugar syrup</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹149</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="desserts" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&h=350&fit=crop" alt="Chocolate Lava Cake">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Chocolate Lava Cake</h3>
+                            <p class="menu-description">Warm chocolate cake with molten center, served with vanilla ice cream</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹299</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="desserts" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?w=500&h=350&fit=crop" alt="Kulfi">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Royal Kulfi</h3>
+                            <p class="menu-description">Traditional Indian ice cream with pistachios and cardamom</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹179</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="desserts" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&h=350&fit=crop" alt="Fruit Salad">
+                        </div>
+                        <div class="menu-info">
+                            <h3 class="menu-name">Fresh Fruit Salad</h3>
+                            <p class="menu-description">Seasonal fresh fruits with honey and mint dressing</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">₹199</span>
+                                <button class="btn-add-cart">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-images" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=700&fit=crop" alt="Restaurant Interior">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400&h=400&fit=crop" alt="Chef Cooking">
+                    </div>
+                </div>
+                
+                <div class="about-text" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <h2 class="section-title">Our <span class="highlight">Story</span></h2>
+                    <h3 class="about-tagline">Serving quality food with authentic taste since 2015</h3>
+                    
+                    <p class="about-description">
+                        At Spice Villa, we believe in the power of great food to bring people together. 
+                        Our journey began with a simple mission: to serve authentic, flavorful dishes 
+                        made with the freshest ingredients and traditional cooking methods.
+                    </p>
+                    
+                    <p class="about-description">
+                        Every recipe is carefully crafted by our expert chefs, blending time-honored 
+                        techniques with modern culinary innovation. From our handpicked spices to our 
+                        farm-fresh produce, quality is at the heart of everything we do.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                            <div class="stat-number">8+</div>
+                            <div class="stat-label">Years of Excellence</div>
+                        </div>
+                        <div class="stat-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Unique Dishes</div>
+                        </div>
+                        <div class="stat-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-phone-alt"></i> Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up" data-aos-duration="800">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right" data-aos-duration="800" data-aos-delay="100">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Visit Us</h4>
+                            <p>123 Food Street, Culinary Plaza<br>Mumbai, Maharashtra 400001<br>India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-volume"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Call Us</h4>
+                            <p>+91 82172 04054<br>+91 12345 67890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Us</h4>
+                            <p>info@spicevilla.com<br>orders@spicevilla.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p>+91 82172 04054</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-actions" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <a href="https://wa.me/918217204054" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                    
+                    <a href="#menu" class="btn btn-primary btn-large">
+                        <i class="fas fa-shopping-cart"></i> Order Now
+                    </a>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-zomato"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-utensils"></i> Spice Villa</h3>
+                    <p>Experience the authentic taste of traditional cuisine with a modern twist.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <p>Mon - Fri: 11:00 AM - 11:00 PM</p>
+                    <p>Sat - Sun: 10:00 AM - 12:00 AM</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Spice Villa Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
